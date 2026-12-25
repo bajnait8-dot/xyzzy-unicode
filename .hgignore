@@ -1,13 +1,1 @@
-syntax: glob
-ipch
-xyzzy.opensdf
-xyzzy.sdf
-xyzzy.suo
-Debug
-DebugANSI
-Release
-ReleaseANSI
-*.vcxproj.user
-unicode
-zlib
-*.lc
+TÖRŐLVE 
